@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeevika | Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Admin Dashboard</h1>
+    <p>Manage your portfolio ♡</p>
+    <a href="index.html">← View Public Portfolio</a>
+</header>
+
+<section>
+    <h2>Add a New Project</h2>
+
+    <form id="projectForm">
+        <p>Project Title</p>
+        <input id="title" type="text" placeholder="Enter project title" required>
+
+        <p>Project Description</p>
+        <textarea id="description" placeholder="Describe your project" required></textarea>
+
+        <p>Technologies (separate with commas)</p>
+        <input id="technologies" type="text" placeholder="HTML, CSS, JavaScript">
+
+        <button type="submit">Add Project ♡</button>
+    </form>
+</section>
+
+<section>
+    <h2>My Existing Projects</h2>
+    <div id="projectList">Loading projects...</div>
+</section>
+
+<section>
+    <h2>Manage Skills</h2>
+
+    <form id="skillForm">
+        <p>Skill Name</p>
+        <input id="skillInput" type="text" placeholder="e.g., Node.js, Python, React" required>
+        <button type="submit">Add Skill ♡</button>
+    </form>
+
+    <h3>My Existing Skills</h3>
+    <div id="skillList">Loading skills...</div>
+</section>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

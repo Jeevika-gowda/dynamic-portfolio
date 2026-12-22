@@ -1,0 +1,32 @@
+{
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Creative Thinking",
+    "Problem Solving"
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Personal Portfolio",
+      "description": "A classy pink personal portfolio website built using HTML and CSS.",
+      "technologies": [
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "My Next Project",
+      "description": "An exciting project coming soon.",
+      "technologies": [
+        "JavaScript"
+      ]
+    }
+  ],
+  "achievements": [
+    "Built a Full-Stack Dynamic Portfolio & Admin Dashboard",
+    "Completed Web Development & REST API Fundamentals"
+  ]
+}
